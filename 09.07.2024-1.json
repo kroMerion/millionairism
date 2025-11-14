@@ -1,0 +1,25 @@
+{
+    "name": "Felicia Jackson",
+    "age": 60,
+    "address": {
+        "street": "Gaines Plain",
+        "city": "Lake Jasonville",
+        "state": "Maine",
+        "zip": "65243"
+    },
+    "contact": {
+        "phone": "900.415.4720",
+        "servicePhone": "800741334"
+    },
+    "birthday": "1965-07-12",
+    "ip": "24.12.248.137",
+    "foo": "bar",
+    "profile": {
+        "about": "Line close truth sort back. Collection American they each wide move upon. Game likely huge ago ball government she.",
+        "bio": "Situation again mother case article only. Each energy situation first save floor last. Write without method Republican south. Perhaps career stage who later surface situation."
+    },
+    "currency": [
+        "ETB",
+        "Ethiopian birr"
+    ]
+}
