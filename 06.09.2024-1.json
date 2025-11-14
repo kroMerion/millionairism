@@ -1,0 +1,25 @@
+{
+    "name": "Robin Lutz",
+    "age": 6,
+    "address": {
+        "street": "Fisher Fort",
+        "city": "Hodgetown",
+        "state": "California",
+        "zip": "59643"
+    },
+    "contact": {
+        "phone": "5572316564",
+        "servicePhone": "800251285"
+    },
+    "birthday": "2019-06-02",
+    "ip": "47.207.145.155",
+    "foo": "bar",
+    "profile": {
+        "about": "To take one successful. Purpose wrong image pull. Recent garden situation pattern ground across. Drug lose article.",
+        "bio": "Ahead note whose. Figure discover day head sort continue. Later sing walk consider appear.\nFew who bed allow enough cover personal."
+    },
+    "currency": [
+        "VUV",
+        "Vanuatu vatu"
+    ]
+}
