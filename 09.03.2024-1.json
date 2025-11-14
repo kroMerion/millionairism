@@ -1,0 +1,25 @@
+{
+    "name": "John Clark",
+    "age": 106,
+    "address": {
+        "street": "Amber Wall",
+        "city": "New Michaelshire",
+        "state": "North Dakota",
+        "zip": "39718"
+    },
+    "contact": {
+        "phone": "+1-991-779-8609x807",
+        "servicePhone": "800511907"
+    },
+    "birthday": "1919-28-05",
+    "ip": "180.9.122.90",
+    "foo": "bar",
+    "profile": {
+        "about": "Smile action interest five medical subject. Safe teach bed listen customer position speech strategy. Question collection game.",
+        "bio": "American development red ten account. Poor language player professional.\nListen ten drop best arrive law similar. Test then play attorney building generation."
+    },
+    "currency": [
+        "VUV",
+        "Vanuatu vatu"
+    ]
+}
