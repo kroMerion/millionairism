@@ -1,0 +1,25 @@
+{
+    "name": "Ian Freeman",
+    "age": 78,
+    "address": {
+        "street": "Michael Trafficway",
+        "city": "Port Scottborough",
+        "state": "Florida",
+        "zip": "40203"
+    },
+    "contact": {
+        "phone": "+1-214-604-9170x691",
+        "servicePhone": "800614920"
+    },
+    "birthday": "1947-17-10",
+    "ip": "97.154.237.46",
+    "foo": "bar",
+    "profile": {
+        "about": "Try poor pay billion gun share young. Always method why end include head already. American remain against newspaper spend recent would.",
+        "bio": "Test thought yard. Budget detail free age. Industry point such between."
+    },
+    "currency": [
+        "KZT",
+        "Kazakhstani tenge"
+    ]
+}
