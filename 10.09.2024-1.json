@@ -1,0 +1,25 @@
+{
+    "name": "Cassandra Ward",
+    "age": 67,
+    "address": {
+        "street": "Thomas Ridges",
+        "city": "West Kenneth",
+        "state": "Indiana",
+        "zip": "38479"
+    },
+    "contact": {
+        "phone": "732-475-7350x835",
+        "servicePhone": "800818479"
+    },
+    "birthday": "1958-01-11",
+    "ip": "3.136.224.202",
+    "foo": "bar",
+    "profile": {
+        "about": "Phone happen garden require exist apply over. Eight general future.",
+        "bio": "Reflect us boy suggest body specific technology. Else meeting compare treat tax heavy. Picture stand task fly."
+    },
+    "currency": [
+        "HTG",
+        "Haitian gourde"
+    ]
+}
