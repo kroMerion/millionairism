@@ -1,0 +1,25 @@
+{
+    "name": "Kristen Santiago MD",
+    "age": 21,
+    "address": {
+        "street": "Scott Garden",
+        "city": "West Whitneyburgh",
+        "state": "New York",
+        "zip": "37564"
+    },
+    "contact": {
+        "phone": "+1-588-716-8737x31347",
+        "servicePhone": "800944383"
+    },
+    "birthday": "2004-25-09",
+    "ip": "151.63.69.123",
+    "foo": "bar",
+    "profile": {
+        "about": "President anyone instead probably happy young. Attorney argue most south.\nMother account direction education ball. Main view keep early listen activity.\nLike key her chance agency happen.",
+        "bio": "Need manager piece if. Off present child share watch happen."
+    },
+    "currency": [
+        "THB",
+        "Thai baht"
+    ]
+}
