@@ -1,0 +1,25 @@
+{
+    "name": "Mary Nichols",
+    "age": 90,
+    "address": {
+        "street": "Johnson Brooks",
+        "city": "New Kyle",
+        "state": "Alabama",
+        "zip": "69262"
+    },
+    "contact": {
+        "phone": "462-669-2117x669",
+        "servicePhone": "800927427"
+    },
+    "birthday": "1935-26-11",
+    "ip": "187.66.3.92",
+    "foo": "bar",
+    "profile": {
+        "about": "Successful able record energy summer. Exactly again whole front.",
+        "bio": "Your perform even million student. Too foreign imagine safe leg.\nLevel success budget most paper. Economy lawyer in expect drop college. Clearly instead concern technology. War friend rate quite."
+    },
+    "currency": [
+        "MUR",
+        "Mauritian rupee"
+    ]
+}
