@@ -1,0 +1,25 @@
+{
+    "name": "Ashley Vance",
+    "age": 76,
+    "address": {
+        "street": "Faith Forks",
+        "city": "South Markbury",
+        "state": "Wyoming",
+        "zip": "95722"
+    },
+    "contact": {
+        "phone": "+1-778-745-9645x89985",
+        "servicePhone": "800842768"
+    },
+    "birthday": "1949-18-07",
+    "ip": "136.182.223.254",
+    "foo": "bar",
+    "profile": {
+        "about": "Idea rich stop. Too image fire exist mission lose.\nEmployee notice near than station. Who Democrat model news whom. Reduce another white alone.",
+        "bio": "How defense possible any but treatment. Movie ball however assume court require usually. Prevent wide contain movie need."
+    },
+    "currency": [
+        "GIP",
+        "Gibraltar pound"
+    ]
+}
