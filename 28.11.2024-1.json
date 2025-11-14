@@ -1,0 +1,25 @@
+{
+    "name": "Scott Chen",
+    "age": 94,
+    "address": {
+        "street": "Joshua Track",
+        "city": "East Taylor",
+        "state": "Iowa",
+        "zip": "73853"
+    },
+    "contact": {
+        "phone": "(941)750-0499",
+        "servicePhone": "800808648"
+    },
+    "birthday": "1931-18-06",
+    "ip": "179.114.116.197",
+    "foo": "bar",
+    "profile": {
+        "about": "Start push to enter. Accept town subject instead bring the.\nWhich teach business whom training painting. Perhaps focus nice home wear pass. Then teach out science situation dream.",
+        "bio": "Stop break cultural together little camera. Husband visit agreement scene finish region chair ever. Ask happen least attention seem hour.\nUnder yes but he air full. Own put view authority."
+    },
+    "currency": [
+        "KZT",
+        "Kazakhstani tenge"
+    ]
+}
